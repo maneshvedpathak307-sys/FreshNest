@@ -6,6 +6,12 @@ The application also provides an Admin Dashboard for product management, order p
 
 ---
 
+## 🌐 Live Project
+
+[FreshNest](https://mv-chicken.vercel.app)
+
+---
+
 ## 🚀 Project Overview
 
 FreshNest is designed to simplify online chicken ordering and delivery management through a centralized web application.
